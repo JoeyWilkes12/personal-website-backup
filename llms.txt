@@ -1,6 +1,6 @@
 # Joseph (Joey) Wilkes
 
-> Data, cloud, and AI portfolio. 3 portfolio websites, seven academic reports, 11 completed certifications and courses, 17 Google Skills badges, 19 LinkedIn Learning certificates, résumé, and 7 recommendations.
+> Data, cloud, and AI portfolio. 4 portfolio websites, seven academic reports, 11 completed certifications and courses, 17 Google Skills badges, 19 LinkedIn Learning certificates, résumé, and 7 recommendations.
 
 ## Site index
 
@@ -9,6 +9,7 @@
 - [Professional experience](https://joey-wilkes-home.vercel.app/professional-experience/)
 - [Academic experience](https://joey-wilkes-home.vercel.app/academic-experience/)
 - [Résumé](https://joey-wilkes-home.vercel.app/resume/)
+- [AI FinOps Engineer at T. Rowe Price](https://joey-wilkes-home.vercel.app/resume/t-rowe-price/)
 - [Reservoir Thinning](https://joey-wilkes-home.vercel.app/academic-experience/reservoir-thinning/)
 - [RISK Game Prediction](https://joey-wilkes-home.vercel.app/academic-experience/risk-game-prediction/)
 - [General Conference NLP](https://joey-wilkes-home.vercel.app/academic-experience/general-conference-nlp/)
@@ -21,6 +22,51 @@
 
 Name: Joseph Wilkes; also known as Joey Wilkes.
 [Full résumé](https://joey-wilkes-home.vercel.app/resume/) | [Résumé PDF](https://joey-wilkes-home.vercel.app/assets/resume/joseph-wilkes-resume.pdf) | [LinkedIn](https://www.linkedin.com/in/joseph-b-wilkes) | [GitHub](https://github.com/JoeyWilkes12)
+
+### AI FinOps Engineer — T. Rowe Price
+
+December 2026 – Present | On-site in Maryland, USA
+
+[Full job description](https://joey-wilkes-home.vercel.app/resume/t-rowe-price/)
+
+#### Responsibilities from the job posting
+
+- Develop and maintain cost transparency for AI and machine learning workloads, including compute, storage, networking, model training, inference, and third-party AI platform usage.
+- Create and manage reporting, dashboards, and KPIs to track AI-related spend, utilization, efficiency, and business value across teams and use cases.
+- Partner with architecture, engineering, platform, and data science teams to identify opportunities to improve cost, performance, and utilization of AI infrastructure and services.
+- Analyze AI workload consumption patterns and recommend optimization strategies related to: (1) model selection and deployment approach (2) compute and GPU sizing (3) workload scheduling (4) storage lifecycle management (5) inference efficiency (6) vendor and API usage
+- Support the design and implementation of showback and chargeback models for AI-related services to improve accountability and decision-making.
+- Build forecasting and budgeting models for AI platform usage, cloud consumption, and external vendor spend.
+- Help define and enforce lightweight governance standards for AI infrastructure, including tagging, budgeting, provisioning controls, usage monitoring, and lifecycle management.
+- Collaborate with Finance and Procurement to support vendor evaluation, pricing analysis, contract planning, and consumption optimization for AI platforms and services.
+- Partner with Risk, Security, and Compliance stakeholders to ensure AI cost optimization practices align with enterprise controls and regulatory expectations.
+- Automate cost management and governance processes using scripting, infrastructure-as-code, and cloud-native tooling.
+- Evaluate tradeoffs among hosted AI services, internally managed platforms, and open-source model deployments with a focus on cost, scalability, security, and operational supportability.
+- Contribute to firmwide best practices for responsible, efficient, and scalable AI adoption.
+
+#### Required qualifications
+
+- Bachelor’s degree or equivalent work experience in Computer Science, Engineering, Information Systems, Finance, Data Analytics, or a related field.
+- Experience in one or more of the following areas: FinOps, cloud engineering, platform engineering, DevOps, MLOps, data engineering, or infrastructure cost management.
+- Deep familiarity with LLM pricing mechanics: context windows, caching, batching, input/output token splits, and tier structures.
+- Strong understanding of cloud cost drivers, including compute, storage, networking, and managed platform services.
+- Familiarity with AI/ML workload patterns such as model training, fine-tuning, batch inference, real-time inference, and data pipeline processing.
+- Experience with at least one major cloud platform, such as AWS or Azure.
+- Experience using cloud cost management, observability, or reporting tools.
+- Proficiency in Python, SQL, or similar scripting/query languages.
+- Experience building dashboards, reports, or analytics to support cost transparency and operational decision-making.
+- Strong analytical and problem-solving skills with the ability to translate technical usage into financial and business insights.
+- Strong communication and collaboration skills, with the ability to work effectively across technical, operational, and business teams.
+
+#### Preferred qualifications
+
+- Experience supporting generative AI or large language model workloads, including token-based pricing models and inference cost optimization.
+- Familiarity with enterprise AI and data platforms such as Databricks, Snowflake, SageMaker, Azure ML, or similar technologies.
+- Understanding of GPU utilization, accelerator economics, and performance-cost tradeoff analysis.
+- Knowledge of enterprise tagging, cost allocation, and budget governance practices.
+- Experience in a financial services or other highly regulated environment.
+- Familiarity with enterprise risk, security, and control expectations related to technology and data platforms.
+- Relevant certifications in cloud platforms, FinOps, Technology Business Management or infrastructure engineering.
 
 ### Data Scientist & Data Science Consultant, Product Office — Anglepoint
 
@@ -75,6 +121,7 @@ Coursework: Machine Learning, Optimization, Algorithm Design, Linear Algebra, Di
 - [How well can AI models play Queens?](https://joeywilkes12.github.io/queens-model-assessment/#/executive-summary): AI Evals. Extensive computational & scientific assessment of various AI models ability to play logical puzzle Queens. Tags: Frontier Foundation Models, Decision Models, Jev, OpenRouter, LangSmith, SubQ Snap. Also: [Open Queens Solver](https://joeywilkes12.github.io/queens-solver-router/).
 - [FinOps FOCUS Explorer](https://joeywilkes12.github.io/finops-focus-router/): Cloud Cost Management. A cost dashboard, data explorer, and live use case queries over the FinOps FOCUS 1.0 sample billing data from Amazon Web Services (AWS), Microsoft Azure, Oracle Cloud Infrastructure (OCI), and Google Cloud Platform (GCP). Tags: Forecasting, time-series, Prophet, SQL, IT Financial Management, Cost Anomaly detection.
 - [Agent Skills Resource Library](https://joeywilkes12.github.io/agent-skills-resource-library/): AI agents. Resources and guides for building, troubleshooting, and evaluating AI agent skills. Tags: MCP, Skills for AI agents, skill.md.
+- [PyRisk field manual](https://joeywilkes12.github.io/pyrisk-router/): Data science. An interactive field manual that teaches supervised machine learning through 5,141 simulated six-player Risk games: game-grouped splits, calibrated win probabilities, TreeSHAP attribution, and survival analysis. Tags: Data science, Supervised machine learning, scikit-learn (sklearn), XGBoost, Python, Data analysis, Model calibration, SHAP explainability, Survival analysis, Feature engineering. Research origin: [RISK Game Prediction](https://joey-wilkes-home.vercel.app/academic-experience/risk-game-prediction/).
 - [Queens Solver](https://joeywilkes12.github.io/queens-solver-router/): Turn a Queens screenshot into a solved board with computer vision and constraint solving. Technology: Python, OpenCV, Z3, Streamlit.
 - Queens Solver example: a hard puzzle from 2026-10-04 solved in 20 seconds against a 4 minute 17 second player average (as of 5 October 2026, 03:20 UTC), with Python, OpenCV, Z3, Streamlit.
 
@@ -93,6 +140,7 @@ Coursework: Machine Learning, Optimization, Algorithm Design, Linear Algebra, Di
 - Authors: Jacob Murri, Joseph Wilkes, Caleb Wilson, Lukas Erekson. Document date: December 10, 2020.
 - Topics: Machine learning, Simulation, Data engineering.
 - [Original report PDF (17 pages)](https://joey-wilkes-home.vercel.app/assets/reports/risk-game-prediction.pdf)
+- Portfolio extension: [PyRisk field manual](https://joeywilkes12.github.io/pyrisk-router/): An interactive field manual that teaches supervised machine learning through 5,141 simulated six-player Risk games: game-grouped splits, calibrated win probabilities, TreeSHAP attribution, and survival analysis.
 
 ### General Conference NLP
 
@@ -245,4 +293,4 @@ Audio*: [Listen to this recommendation](https://joey-wilkes-home.vercel.app/asse
 
 Machine-readable profile: https://joey-wilkes-home.vercel.app/profile.json
 Credential metadata checked: 2026-10-01.
-Résumé source: PDF dated 2026-10-11; latest employment end date: 2026-09.
+Résumé source: PDF dated 2026-11-25; latest employment end date: 2026-09.
