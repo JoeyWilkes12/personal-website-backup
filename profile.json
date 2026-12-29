@@ -2,7 +2,7 @@
   "name": "Joseph Wilkes",
   "displayName": "Joey Wilkes",
   "site": "https://joey-wilkes-home.vercel.app",
-  "version": "1.7.3",
+  "version": "1.8.1",
   "focus": [
     "Data",
     "Cloud",
@@ -631,6 +631,20 @@
       ]
     }
   },
+  "writing": [
+    {
+      "title": "Christmas Cookbook Creation with Claude Opus 5.6 Ultracode & GPT Dynamic Workflows",
+      "description": "I spent some free time over the holidays turning our shared recipe document into a cookbook and a small private website, using Canva, Claude and Vercel.",
+      "url": "https://joey-wilkes-home.vercel.app/writing/family-cookbook/",
+      "published": "2026-12-25",
+      "updated": "2026-12-28",
+      "topics": [
+        "family",
+        "cooking",
+        "Claude"
+      ]
+    }
+  ],
   "recommendations": {
     "count": 7,
     "quoteOnly": true,
