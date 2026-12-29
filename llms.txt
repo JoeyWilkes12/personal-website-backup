@@ -17,6 +17,7 @@
 - [Non-Trivial Evasion](https://joey-wilkes-home.vercel.app/academic-experience/non-trivial-evasion/)
 - [Non-Trivial Pursuit](https://joey-wilkes-home.vercel.app/academic-experience/non-trivial-pursuit/)
 - [Childhood Computational Thinking](https://joey-wilkes-home.vercel.app/academic-experience/literature-review/)
+- [Writing](https://joey-wilkes-home.vercel.app/writing/)
 
 ## Résumé and professional experience
 
@@ -251,6 +252,10 @@ Coursework: Machine Learning, Optimization, Algorithm Design, Linear Algebra, Di
 - [AWS: Controlling Cost](https://joey-wilkes-home.vercel.app/assets/linkedin-learning/aws-controlling-cost.pdf): LinkedIn Learning course completion certificate, completed 2023-03-13, 2 hours 35 min.
 - [Data Engineering Foundations](https://joey-wilkes-home.vercel.app/assets/linkedin-learning/data-engineering-foundations.pdf): LinkedIn Learning course completion certificate, completed 2022-03-20, 1 hour 3 min.
 - [Machine Learning and AI Foundations: Classification Modeling](https://joey-wilkes-home.vercel.app/assets/linkedin-learning/machine-learning-and-ai-foundations-classification-modeling.pdf): LinkedIn Learning course completion certificate, completed 2022-03-08, 2 hours 0 min.
+
+## Writing
+
+- [Christmas Cookbook Creation with Claude Opus 5.6 Ultracode & GPT Dynamic Workflows](https://joey-wilkes-home.vercel.app/writing/family-cookbook/): I spent some free time over the holidays turning our shared recipe document into a cookbook and a small private website, using Canva, Claude and Vercel. Published 2026-12-25; updated 2026-12-28. Topics: family, cooking, Claude.
 
 ## Recommendations
 
